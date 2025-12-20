@@ -95,13 +95,6 @@ eas build --profile preview --platform android
 
 ---
 
-## 🔗 Deep Linking
-
-- **Scheme**: `eksora://`
-- **Universal/App Links**: `https://eksora.com/dl/...`
-
----
-
 ## 📁 Cấu trúc thư mục (tóm tắt)
 
 ```bash
